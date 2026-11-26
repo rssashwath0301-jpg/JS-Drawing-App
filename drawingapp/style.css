@@ -1,0 +1,108 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 900px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+select, button {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+select {
+    background: #eee;
+}
+
+input[type="color"] {
+    width: 45px;
+    height: 35px;
+    cursor: pointer;
+}
+
+input[type="range"] {
+    width: 90px;
+    cursor: pointer;
+}
+
+button {
+    background: #6c63ff;
+    color: white;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #483dce;
+}
+
+#clear {
+    background: #ff4d4d;
+}
+
+#clear:hover {
+    background: #cc0000;
+}
+
+#erase {
+    background: #ff9800;
+}
+
+#erase:hover {
+    background: #e68900;
+}
+
+canvas {
+    border: 2px solid #333;
+    background: white;
+    border-radius: 8px;
+    cursor: crosshair;
+    width: 100%;
+    height: auto;
+    touch-action: none;
+}
+
+.footer {
+    margin-top: 15px;
+    margin-bottom: 0;
+    color: #555;
+}
